@@ -9,7 +9,7 @@ import {
 import { Button } from "@/components/ui/button";
 import { Menu, X } from "lucide-react";
 import { cn } from "@/lib/utils";
-import NavLogo from "@/assets/mexaclean-nav-logo (1).webp";
+import NavLogo from "@/assets/mexaclean-nav-logo.webp";
 
 const Navigation: React.FC = () => {
   const location = useLocation();
