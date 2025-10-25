@@ -3,6 +3,7 @@ import { Link } from "react-router-dom";
 import ServiceCard from "@/components/ServiceCard";
 import TitleImg from "@/assets/mexaclean-logo.webp";
 import ScrollAnimation from "@/components/ScrollAnimation";
+import Footer from "@/components/Footer";
 
 const Home: React.FC = () => {
   return (
@@ -103,7 +104,9 @@ const Home: React.FC = () => {
 
       <section id="coverage"></section>
 
-      <section id="callToAction" className="mt-6 text-center"></section>
+      <section id="callToAction" className="text-center"></section>
+
+      <Footer />
     </div>
   );
 };

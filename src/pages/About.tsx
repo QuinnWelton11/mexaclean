@@ -1,4 +1,4 @@
-import AboutHero from "@/assets/about-hero.webp";
+import AboutHero from "@/assets/about-hero-2.webp";
 import OwnerImg from "@/assets/mexaclean-owner-img.webp";
 import CareIcon from "@/assets/heart.webp";
 import QualityIcon from "@/assets/badge.webp";
@@ -13,6 +13,7 @@ const About: React.FC = () => {
       <div>
         <img
           src={AboutHero}
+          fetchPriority="high"
           alt="About Mexaclean hero image"
           className="w-full h-auto lg:h-100 xl:h-150 2xl:h-200 object-cover object-center lg:object-bottom"
         />
@@ -67,7 +68,7 @@ const About: React.FC = () => {
                   <img
                     src={OwnerImg}
                     alt="Pao, the founder of Mexaclean"
-                    className="w-full px-5 md:pl-4 max-w-xs rounded-xl shadow-lg"
+                    className="w-full px-5 md:pl-4 max-w-xs rounded-full shadow-lg"
                   />
                 </div>
                 <div className="md:w-1/2 md:mr-20">

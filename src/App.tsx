@@ -4,11 +4,13 @@ import Home from "./pages/Home";
 import About from "./pages/About";
 import Contact from "./pages/Contact";
 import "./App.css";
+import Nav from "@/components/Navigation";
+import Footer from "@/components/Footer";
 
 function App() {
   return (
     <Router>
-      <div className="min-h-screen bg-gray-50">
+      <div className="min-h-screen bg-gray-50 overflow-x-hidden">
         <Navigation />
         <Routes>
           <Route path="/" element={<Home />} />

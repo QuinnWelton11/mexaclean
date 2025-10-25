@@ -26,7 +26,7 @@ const Navigation: React.FC = () => {
   };
 
   return (
-    <nav className="bg-white shadow-lg w-full border-b border-rose-200">
+    <nav className="bg-white shadow-lg w-full border-b border-rose-200 sticky top-0 z-50">
       <div className="max-w-7xl mx-auto px-4 sm:px-6">
         <div className="flex justify-between items-center py-3">
           <div className="text-lg sm:text-xl font-bold text-gray-900">
