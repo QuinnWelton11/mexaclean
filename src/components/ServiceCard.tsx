@@ -1,4 +1,4 @@
-import { serviceData } from "../data/serviceData.js";
+import { serviceData } from "../data/serviceData";
 import { Button } from "@/components/ui/button";
 import { Link } from "react-router-dom";
 

@@ -3,7 +3,15 @@ import Kitchen from "../assets/kitchen.png";
 import AllRooms from "../assets/house.png";
 import Bedrooms from "../assets/bedroom.png";
 
-export const serviceData = [
+interface ServiceData {
+  id: number;
+  title: string;
+  image: string;
+  alt: string;
+  services: string[];
+}
+
+export const serviceData: ServiceData[] = [
   {
     id: 1,
     title: "Bathrooms",
