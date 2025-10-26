@@ -4,10 +4,33 @@ import { Button } from "@/components/ui/button";
 import { Link } from "react-router-dom";
 import ScrollAnimation from "@/components/ScrollAnimation";
 import StaggeredList from "@/components/StaggeredList";
+import SEO from "@/components/SEO";
 
 function BathroomCleaning() {
+  const structuredData = {
+    "@context": "https://schema.org",
+    "@type": "Service",
+    name: "Professional Bathroom Cleaning Services",
+    description:
+      "Deep bathroom cleaning services in Vancouver, BC. Professional cleaning of toilets, showers, tubs, tiles, and grout. Serving Lower Mainland & Fraser Valley with eco-friendly products.",
+    provider: {
+      "@type": "LocalBusiness",
+      name: "Mexaclean",
+      areaServed: ["Vancouver BC", "Lower Mainland BC", "Fraser Valley BC"],
+    },
+    serviceType: "Bathroom Cleaning",
+    url: "https://mexaclean.com/bathroom-cleaning",
+  };
+
   return (
     <>
+      <SEO
+        title="Professional Bathroom Cleaning Services Vancouver BC | Mexaclean"
+        description="Expert bathroom cleaning services in Vancouver, BC. Deep cleaning of toilets, showers, tubs, tiles & grout. Eco-friendly products. Serving Lower Mainland & Fraser Valley. Get your free quote today!"
+        keywords="bathroom cleaning Vancouver, professional bathroom cleaning BC, deep bathroom cleaning Lower Mainland, Fraser Valley bathroom cleaning, toilet cleaning service, shower cleaning Vancouver, grout cleaning BC"
+        canonical="https://mexaclean.com/bathroom-cleaning"
+        structuredData={structuredData}
+      />
       <div className="-mt-10 lg:-mt-9">
         <section id="br-hero">
           <img
@@ -139,10 +162,14 @@ function BathroomCleaning() {
             <StaggeredList
               delay={500}
               animation="bounceUp"
-              className="space-y-6"
+              className="space-y-6 text-shadow-black/20 text-shadow-md"
             >
               <div className="bg-rose-400 rounded-lg p-6 flex items-start gap-4 text-white">
-                <img src={Checkmark} alt="" className="w-8 h-8 flex-shrink-0" />
+                <img
+                  src={Checkmark}
+                  alt=""
+                  className="w-8 h-8 flex-shrink-0 shadow-emerald-950/25 shadow-lg rounded-full"
+                />
                 <p className="text-sm sm:text-base">
                   <em className="font-semibold">Personal Touch: </em>
                   Independently owned, we treat every home with care.
@@ -150,7 +177,11 @@ function BathroomCleaning() {
               </div>
 
               <div className="bg-rose-400 rounded-lg p-6 flex items-start gap-4 text-white">
-                <img src={Checkmark} alt="" className="w-8 h-8 flex-shrink-0" />
+                <img
+                  src={Checkmark}
+                  alt=""
+                  className="w-8 h-8 flex-shrink-0 shadow-emerald-950/25 shadow-lg rounded-full"
+                />
                 <p className="text-sm sm:text-base">
                   <em className="font-semibold">Safe & Effective: </em>
                   Eco-friendly products safe for families and pets.
@@ -158,7 +189,11 @@ function BathroomCleaning() {
               </div>
 
               <div className="bg-rose-400 rounded-lg p-6 flex items-start gap-4 text-white">
-                <img src={Checkmark} alt="" className="w-8 h-8 flex-shrink-0" />
+                <img
+                  src={Checkmark}
+                  alt=""
+                  className="w-8 h-8 flex-shrink-0 shadow-emerald-950/25 shadow-lg rounded-full"
+                />
                 <p className="text-sm sm:text-base">
                   <em className="font-semibold">Reliable Results: </em>
                   Consistency and attention to detail, every time.

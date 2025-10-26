@@ -1,13 +1,36 @@
-import AllRoomHero from "@/assets/house.png";
+import AllRoomHero from "@/assets/allhome-cleaning-hero.webp";
 import Checkmark from "@/assets/checked.webp";
 import { Button } from "@/components/ui/button";
 import { Link } from "react-router-dom";
 import ScrollAnimation from "@/components/ScrollAnimation";
 import StaggeredList from "@/components/StaggeredList";
+import SEO from "@/components/SEO";
 
 function AllRoomCleaning() {
+  const structuredData = {
+    "@context": "https://schema.org",
+    "@type": "Service",
+    name: "Complete Home Cleaning Services",
+    description:
+      "Complete home cleaning services in Vancouver, BC. Comprehensive cleaning of all rooms, bathrooms, kitchens, and living areas. Serving Lower Mainland & Fraser Valley with eco-friendly products.",
+    provider: {
+      "@type": "LocalBusiness",
+      name: "Mexaclean",
+      areaServed: ["Vancouver BC", "Lower Mainland BC", "Fraser Valley BC"],
+    },
+    serviceType: "Complete Home Cleaning",
+    url: "https://mexaclean.com/all-room-cleaning",
+  };
+
   return (
     <>
+      <SEO
+        title="Complete Home Cleaning Services Vancouver BC | Whole House Cleaning | Mexaclean"
+        description="Complete home cleaning services in Vancouver, BC. Comprehensive cleaning of all rooms, bathrooms, kitchens & living areas. Eco-friendly products. Serving Lower Mainland & Fraser Valley. Get your free quote!"
+        keywords="complete home cleaning Vancouver, whole house cleaning BC, comprehensive cleaning Lower Mainland, Fraser Valley home cleaning, full house cleaning service, residential cleaning Vancouver, deep house cleaning BC"
+        canonical="https://mexaclean.com/all-room-cleaning"
+        structuredData={structuredData}
+      />
       <div className="-mt-10 lg:-mt-9">
         <section id="allroom-hero">
           <img
@@ -139,10 +162,14 @@ function AllRoomCleaning() {
             <StaggeredList
               delay={500}
               animation="bounceUp"
-              className="space-y-6"
+              className="space-y-6 text-shadow-black/20 text-shadow-md"
             >
               <div className="bg-rose-400 rounded-lg p-6 flex items-start gap-4 text-white">
-                <img src={Checkmark} alt="" className="w-8 h-8 flex-shrink-0" />
+                <img
+                  src={Checkmark}
+                  alt=""
+                  className="w-8 h-8 flex-shrink-0 shadow-emerald-950/25 shadow-lg rounded-full"
+                />
                 <p className="text-sm sm:text-base">
                   <em className="font-semibold">Complete Coverage: </em>
                   Every room cleaned to the same high standard.
@@ -150,7 +177,11 @@ function AllRoomCleaning() {
               </div>
 
               <div className="bg-rose-400 rounded-lg p-6 flex items-start gap-4 text-white">
-                <img src={Checkmark} alt="" className="w-8 h-8 flex-shrink-0" />
+                <img
+                  src={Checkmark}
+                  alt=""
+                  className="w-8 h-8 flex-shrink-0 shadow-emerald-950/25 shadow-lg rounded-full"
+                />
                 <p className="text-sm sm:text-base">
                   <em className="font-semibold">Time Efficient: </em>
                   Complete home transformation in one visit.
@@ -158,7 +189,11 @@ function AllRoomCleaning() {
               </div>
 
               <div className="bg-rose-400 rounded-lg p-6 flex items-start gap-4 text-white">
-                <img src={Checkmark} alt="" className="w-8 h-8 flex-shrink-0" />
+                <img
+                  src={Checkmark}
+                  alt=""
+                  className="w-8 h-8 flex-shrink-0 shadow-emerald-950/25 shadow-lg rounded-full"
+                />
                 <p className="text-sm sm:text-base">
                   <em className="font-semibold">Best Value: </em>
                   Comprehensive service at competitive rates.

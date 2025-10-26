@@ -1,73 +1,166 @@
-# React + TypeScript + Vite
+# Mexaclean - Professional Cleaning Services
 
-This template provides a minimal setup to get React working in Vite with HMR and some ESLint rules.
+A modern, responsive website for Mexaclean, a professional cleaning service based in Vancouver, BC, serving the Lower Mainland and Fraser Valley.
 
-Currently, two official plugins are available:
+## Features
 
-- [@vitejs/plugin-react](https://github.com/vitejs/vite-plugin-react/blob/main/packages/plugin-react) uses [Babel](https://babeljs.io/) (or [oxc](https://oxc.rs) when used in [rolldown-vite](https://vite.dev/guide/rolldown)) for Fast Refresh
-- [@vitejs/plugin-react-swc](https://github.com/vitejs/vite-plugin-react/blob/main/packages/plugin-react-swc) uses [SWC](https://swc.rs/) for Fast Refresh
+- **Modern React Application** - Built with React 19, TypeScript, and Vite
+- **Responsive Design** - Mobile-first design using Tailwind CSS v4
+- **Professional Navigation** - Desktop and mobile-friendly navigation with services dropdown
+- **Service Pages** - Dedicated pages for bathroom, kitchen, bedroom, and complete home cleaning
+- **Contact Form** - EmailJS integration for lead generation
+- **SEO Optimized** - Comprehensive SEO implementation for local search visibility
+- **Smooth Animations** - Custom scroll animations and staggered list animations
 
-## React Compiler
+## SEO Implementation
 
-The React Compiler is not enabled on this template because of its impact on dev & build performances. To add it, see [this documentation](https://react.dev/learn/react-compiler/installation).
+### Meta Tags & Structured Data
 
-## Expanding the ESLint configuration
+- **Primary Meta Tags**: Title, description, keywords optimized for Vancouver cleaning services
+- **Open Graph Tags**: Social media sharing optimization for Facebook
+- **Twitter Cards**: Enhanced Twitter sharing with large images
+- **Local Business Schema**: JSON-LD structured data for Google Business listings
+- **Service-Specific Schema**: Individual service pages with dedicated structured data
 
-If you are developing a production application, we recommend updating the configuration to enable type-aware lint rules:
+### Location-Based SEO
 
-```js
-export default defineConfig([
-  globalIgnores(['dist']),
-  {
-    files: ['**/*.{ts,tsx}'],
-    extends: [
-      // Other configs...
+- **Primary Location**: Vancouver, BC
+- **Service Areas**: Lower Mainland & Fraser Valley
+- **Specific Cities Covered**: Vancouver, Burnaby, Richmond, Surrey, Coquitlam, Langley, Delta, New Westminster, Abbotsford, Chilliwack, Mission, Maple Ridge
 
-      // Remove tseslint.configs.recommended and replace with this
-      tseslint.configs.recommendedTypeChecked,
-      // Alternatively, use this for stricter rules
-      tseslint.configs.strictTypeChecked,
-      // Optionally, add this for stylistic rules
-      tseslint.configs.stylisticTypeChecked,
+### Key SEO Features
 
-      // Other configs...
-    ],
-    languageOptions: {
-      parserOptions: {
-        project: ['./tsconfig.node.json', './tsconfig.app.json'],
-        tsconfigRootDir: import.meta.dirname,
-      },
-      // other options...
-    },
-  },
-])
+- **Canonical URLs**: Prevents duplicate content issues
+- **Sitemap Generation**: Automated sitemap.xml for search engines
+- **Robots.txt**: Search engine crawling instructions
+- **Page-Specific Optimization**: Each page has unique, optimized meta content
+- **Local Keywords**: Strategic use of Vancouver, BC, Lower Mainland, Fraser Valley keywords
+- **Mobile-First**: Responsive design for mobile search ranking
+
+### Target Keywords
+
+- Primary: "cleaning services Vancouver BC", "professional cleaners Lower Mainland"
+- Service-Specific: "bathroom cleaning Vancouver", "kitchen cleaning BC", "house cleaning Fraser Valley"
+- Local: "Mexican cleaning service Vancouver", "family owned cleaning BC"
+
+## Pages & SEO Focus
+
+### Home Page (/)
+
+- **Title**: Mexaclean - Professional Cleaning Services Vancouver BC | Lower Mainland & Fraser Valley
+- **Focus**: Brand awareness, service overview, local presence
+- **Schema**: WebPage + LocalBusiness
+
+### About Page (/about)
+
+- **Title**: About Mexaclean - Our Story & Mexican Heritage | Vancouver BC Cleaning Services
+- **Focus**: Brand story, founder Pao, Mexican heritage, trust building
+- **Schema**: AboutPage + Person (founder)
+
+### Contact Page (/contact)
+
+- **Title**: Contact Mexaclean - Free Quote | Vancouver BC Cleaning Services
+- **Focus**: Lead generation, service areas, contact information
+- **Schema**: ContactPage + LocalBusiness
+
+### Service Pages
+
+1. **Bathroom Cleaning** (/bathroom-cleaning)
+
+   - Focus: Deep bathroom cleaning, eco-friendly products
+   - Schema: Service-specific structured data
+
+2. **Kitchen Cleaning** (/kitchen-cleaning)
+
+   - Focus: Kitchen deep cleaning, appliance cleaning
+   - Schema: Service-specific structured data
+
+3. **Bedroom Cleaning** (/bedroom-cleaning)
+
+   - Focus: Bedroom and closet cleaning services
+   - Schema: Service-specific structured data
+
+4. **Complete Home Cleaning** (/all-room-cleaning)
+   - Focus: Whole house cleaning, comprehensive service
+   - Schema: Service-specific structured data
+
+## Local Business Information
+
+- **Business Name**: Mexaclean
+- **Location**: Vancouver, BC, Canada
+- **Service Areas**: Lower Mainland & Fraser Valley
+- **Business Type**: Residential Cleaning Services
+- **Heritage**: Mexican family-owned business
+- **Founder**: Pao
+- **Specialties**: Eco-friendly cleaning, family-safe products
+
+## Technical Stack
+
+- **Frontend**: React 19 + TypeScript
+- **Styling**: Tailwind CSS v4
+- **Routing**: React Router DOM
+- **UI Components**: shadcn/ui with Radix UI
+- **Icons**: Lucide React
+- **Forms**: EmailJS integration
+- **Build Tool**: Vite
+- **SEO**: Custom SEO component with dynamic meta tags
+
+## Development
+
+```bash
+# Install dependencies
+npm install
+
+# Start development server
+npm run dev
+
+# Build for production
+npm run build
+
+# Preview production build
+npm run preview
 ```
 
-You can also install [eslint-plugin-react-x](https://github.com/Rel1cx/eslint-react/tree/main/packages/plugins/eslint-plugin-react-x) and [eslint-plugin-react-dom](https://github.com/Rel1cx/eslint-react/tree/main/packages/plugins/eslint-plugin-react-dom) for React-specific lint rules:
+## SEO Checklist
 
-```js
-// eslint.config.js
-import reactX from 'eslint-plugin-react-x'
-import reactDom from 'eslint-plugin-react-dom'
+✅ **Technical SEO**
 
-export default defineConfig([
-  globalIgnores(['dist']),
-  {
-    files: ['**/*.{ts,tsx}'],
-    extends: [
-      // Other configs...
-      // Enable lint rules for React
-      reactX.configs['recommended-typescript'],
-      // Enable lint rules for React DOM
-      reactDom.configs.recommended,
-    ],
-    languageOptions: {
-      parserOptions: {
-        project: ['./tsconfig.node.json', './tsconfig.app.json'],
-        tsconfigRootDir: import.meta.dirname,
-      },
-      // other options...
-    },
-  },
-])
-```
+- Meta titles and descriptions
+- Canonical URLs
+- Structured data (JSON-LD)
+- Sitemap generation
+- Mobile responsiveness
+- Page load optimization
+
+✅ **Local SEO**
+
+- Location-specific keywords
+- Service area coverage
+- Local business schema
+- Google Business Profile optimization ready
+- NAP (Name, Address, Phone) consistency
+
+✅ **Content SEO**
+
+- Service-specific landing pages
+- Local keyword integration
+- Mexican heritage storytelling
+- Trust signals and testimonials ready
+- Call-to-action optimization
+
+✅ **User Experience**
+
+- Fast loading times
+- Mobile-first design
+- Clear navigation
+- Contact form conversion optimization
+- Smooth animations and interactions
+
+## Next Steps for SEO
+
+1. **Google Business Profile**: Set up and optimize with photos, hours, services
+2. **Local Citations**: Submit to Vancouver business directories
+3. **Review Management**: Implement Google Reviews collection strategy
+4. **Content Marketing**: Add blog section for cleaning tips and local content
+5. **Analytics**: Implement Google Analytics 4 and Search Console
+6. **Social Media**: Optimize Instagram account for local discovery

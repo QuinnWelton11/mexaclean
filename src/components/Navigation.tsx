@@ -19,6 +19,7 @@ const Navigation: React.FC = () => {
   const [isMobileServicesOpen, setIsMobileServicesOpen] = useState(false);
   const [isServicesOpen, setIsServicesOpen] = useState(false);
   const servicesTriggerRef = useRef<HTMLButtonElement>(null);
+  const mobileServicesTriggerRef = useRef<HTMLButtonElement>(null);
 
   const serviceItems = [
     { path: "/bathroom-cleaning", label: "Bathroom Cleaning" },
@@ -29,10 +30,6 @@ const Navigation: React.FC = () => {
 
   const toggleMobileMenu = () => {
     setIsMobileMenuOpen(!isMobileMenuOpen);
-  };
-
-  const toggleMobileServices = () => {
-    setIsMobileServicesOpen(!isMobileServicesOpen);
   };
 
   // Effect to handle clicks outside and ESC key to close services dropdown
@@ -244,7 +241,16 @@ const Navigation: React.FC = () => {
               {/* Services Submenu for Mobile */}
               <div>
                 <button
-                  onClick={toggleMobileServices}
+                  ref={mobileServicesTriggerRef}
+                  onClick={() => {
+                    setIsMobileServicesOpen(!isMobileServicesOpen);
+                    // If closing, blur the button to remove focus
+                    if (isMobileServicesOpen) {
+                      setTimeout(() => {
+                        mobileServicesTriggerRef.current?.blur();
+                      }, 100);
+                    }
+                  }}
                   className="w-full flex items-center justify-between px-4 py-3 text-sm font-medium rounded-md transition-colors text-gray-700 hover:bg-rose-50 hover:text-rose-700 focus:bg-rose-100 focus:text-rose-800 focus:outline-none focus:ring-2 focus:ring-rose-500 focus:ring-inset"
                 >
                   Services
@@ -264,6 +270,8 @@ const Navigation: React.FC = () => {
                         onClick={() => {
                           setIsMobileMenuOpen(false);
                           setIsMobileServicesOpen(false);
+                          // Blur the mobile services button to remove focus
+                          mobileServicesTriggerRef.current?.blur();
                         }}
                         className={cn(
                           "block px-4 py-2 text-sm rounded-md transition-colors text-gray-600 hover:bg-rose-50 hover:text-rose-700 focus:bg-rose-100 focus:text-rose-800 focus:outline-none focus:ring-2 focus:ring-rose-500 focus:ring-inset",

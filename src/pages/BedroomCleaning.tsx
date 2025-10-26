@@ -1,13 +1,36 @@
-import BedroomHero from "@/assets/bedroom.png";
+import BedroomHero from "@/assets/bedroom-clean-hero.webp";
 import Checkmark from "@/assets/checked.webp";
 import { Button } from "@/components/ui/button";
 import { Link } from "react-router-dom";
 import ScrollAnimation from "@/components/ScrollAnimation";
 import StaggeredList from "@/components/StaggeredList";
+import SEO from "@/components/SEO";
 
 function BedroomCleaning() {
+  const structuredData = {
+    "@context": "https://schema.org",
+    "@type": "Service",
+    name: "Professional Bedroom Cleaning Services",
+    description:
+      "Deep bedroom cleaning services in Vancouver, BC. Professional cleaning of bedrooms, closets, and sleeping areas. Serving Lower Mainland & Fraser Valley with eco-friendly products.",
+    provider: {
+      "@type": "LocalBusiness",
+      name: "Mexaclean",
+      areaServed: ["Vancouver BC", "Lower Mainland BC", "Fraser Valley BC"],
+    },
+    serviceType: "Bedroom Cleaning",
+    url: "https://mexaclean.com/bedroom-cleaning",
+  };
+
   return (
     <>
+      <SEO
+        title="Professional Bedroom Cleaning Services Vancouver BC | Mexaclean"
+        description="Expert bedroom cleaning services in Vancouver, BC. Deep cleaning of bedrooms, closets & sleeping areas. Eco-friendly products. Serving Lower Mainland & Fraser Valley. Get your free quote today!"
+        keywords="bedroom cleaning Vancouver, professional bedroom cleaning BC, deep bedroom cleaning Lower Mainland, Fraser Valley bedroom cleaning, closet cleaning service, sleeping area cleaning Vancouver, bedroom dusting BC"
+        canonical="https://mexaclean.com/bedroom-cleaning"
+        structuredData={structuredData}
+      />
       <div className="-mt-10 lg:-mt-9">
         <section id="bedroom-hero">
           <img
@@ -139,10 +162,14 @@ function BedroomCleaning() {
             <StaggeredList
               delay={500}
               animation="bounceUp"
-              className="space-y-6"
+              className="space-y-6 text-shadow-black/20 text-shadow-md"
             >
               <div className="bg-rose-400 rounded-lg p-6 flex items-start gap-4 text-white">
-                <img src={Checkmark} alt="" className="w-8 h-8 flex-shrink-0" />
+                <img
+                  src={Checkmark}
+                  alt=""
+                  className="w-8 h-8 flex-shrink-0 shadow-emerald-950/25 shadow-lg rounded-full"
+                />
                 <p className="text-sm sm:text-base">
                   <em className="font-semibold">Gentle Care: </em>
                   Respectful handling of personal belongings and delicate items.
@@ -150,7 +177,11 @@ function BedroomCleaning() {
               </div>
 
               <div className="bg-rose-400 rounded-lg p-6 flex items-start gap-4 text-white">
-                <img src={Checkmark} alt="" className="w-8 h-8 flex-shrink-0" />
+                <img
+                  src={Checkmark}
+                  alt=""
+                  className="w-8 h-8 flex-shrink-0 shadow-emerald-950/25 shadow-lg rounded-full"
+                />
                 <p className="text-sm sm:text-base">
                   <em className="font-semibold">Allergen Reduction: </em>
                   Thorough dust removal for better sleep quality.
@@ -158,7 +189,11 @@ function BedroomCleaning() {
               </div>
 
               <div className="bg-rose-400 rounded-lg p-6 flex items-start gap-4 text-white">
-                <img src={Checkmark} alt="" className="w-8 h-8 flex-shrink-0" />
+                <img
+                  src={Checkmark}
+                  alt=""
+                  className="w-8 h-8 flex-shrink-0 shadow-emerald-950/25 shadow-lg rounded-full"
+                />
                 <p className="text-sm sm:text-base">
                   <em className="font-semibold">Privacy Respected: </em>
                   Professional discretion in your most personal space.

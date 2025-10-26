@@ -10,7 +10,7 @@ function Footer() {
       <div className="max-w-7xl mx-auto px-4 sm:px-6">
         <section
           id="contact-info"
-          className="flex flex-col lg:flex-row lg:justify-between lg:items-center space-y-6 lg:space-y-0"
+          className="flex flex-col md:flex-row md:justify-between md:items-center space-y-6 md:space-y-0"
         >
           <div className="flex justify-center lg:justify-start min-w-0">
             <img src={LogoImg} alt="" className="h-10 w-auto max-w-full" />
@@ -38,6 +38,14 @@ function Footer() {
                 Contact
               </Link>
             </li>
+            <li className="whitespace-nowrap">
+              <Link
+                to="/credits"
+                className="hover:text-rose-600 transition-colors"
+              >
+                Credits
+              </Link>
+            </li>
           </ul>
 
           <div className="flex flex-row gap-x-3 sm:gap-x-4 justify-center lg:justify-end min-w-0">
@@ -45,18 +53,18 @@ function Footer() {
               <img
                 src={InstaIcon}
                 alt="Instagram"
-                className="size-8 hover:opacity-75 transition-opacity cursor-pointer"
+                className="size-8 hover:opacity-75 transition-opacity cursor-pointer shadow-rose-700/20 shadow-md rounded-md"
               />
             </Link>
             <img
               src={WhatsAppIcon}
               alt="WhatsApp"
-              className="size-8 hover:opacity-75 transition-opacity cursor-pointer"
+              className="size-8 hover:opacity-75 transition-opacity cursor-pointer shadow-emerald-700/20 shadow-md rounded-md"
             />
             <img
               src={EmailIcon}
               alt="Email"
-              className="size-8 hover:opacity-75 transition-opacity cursor-pointer"
+              className="size-8 hover:opacity-75 transition-opacity cursor-pointer shadow-sky-700/20 shadow-md rounded-md"
             />
           </div>
         </section>
