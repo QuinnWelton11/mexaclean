@@ -2,6 +2,7 @@ import React, { useState } from "react";
 import emailjs from "@emailjs/browser";
 import { Button } from "@/components/ui/button";
 import SEO from "@/components/SEO";
+import { supabase } from "@/lib/supabase";
 
 interface FormData {
   name: string;
@@ -77,6 +78,22 @@ const Contact: React.FC = () => {
     setSubmitStatus("idle");
 
     try {
+      // Save to Supabase database
+      const { error: dbError } = await supabase.from("contacts").insert({
+        name: formData.name,
+        email: formData.email,
+        phone: formData.phone,
+        service_area: formData.serviceArea,
+        message: formData.message,
+        services: formData.services.join(", "),
+        status: "new",
+      });
+
+      if (dbError) {
+        console.error("Database error:", dbError);
+        // Continue anyway to send email
+      }
+
       // EmailJS configuration - you'll need to replace these with your actual values
       const templateParams = {
         from_name: formData.name,
