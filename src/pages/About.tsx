@@ -9,12 +9,12 @@ import ScrollAnimation from "@/components/ScrollAnimation";
 
 const About: React.FC = () => {
   return (
-    <div className="min-h-screen w-full mb-20">
+    <div className="-mt-25 lg:-mt-30">
       <div>
         <img
           src={AboutHero}
           fetchPriority="high"
-          alt="About Mexaclean hero image"
+          alt="About Mexaclean - Professional cleaning team"
           className="w-full h-auto lg:h-100 xl:h-150 2xl:h-200 object-cover object-center lg:object-bottom"
         />
         <h1 className="text-2xl text-white text-shadow-lg md:text-3xl md:py-10 lg:text-4xl lg:py-15 font-semibold text-center py-5 mb-10 bg-rose-400">
@@ -22,32 +22,33 @@ const About: React.FC = () => {
         </h1>
       </div>
 
-      <div className="2xl:max-w-6/8 xl:text-xl mx-auto space-y-10 md:space-y-25 lg:space-y-30">
+      <div className="max-w-5xl mx-auto px-4 sm:px-6 lg:px-8 space-y-12 md:space-y-16 lg:space-y-20 pb-12">
         <ScrollAnimation
           animation="slideRight"
           duration={800}
           bidirectional={true}
           triggerOnce={false}
         >
-          <section
-            id="about-intro"
-            className="flex flex-col justify-center px-3 md:px-5 lg:px-8 space-y-3 xl:space-y-6"
-          >
-            <h2 className="text-xl xl:text-3xl text-rose-800">Our Story</h2>
+          <section id="about-intro" className="space-y-4 lg:space-y-6">
+            <h2 className="text-2xl lg:text-3xl xl:text-4xl text-rose-800 font-semibold">
+              Our Story
+            </h2>
 
-            <p>
-              At Mexaclean, we take pride in delivering spotless results with a
-              personal touch. As an independent cleaning company rooted in
-              Mexican heritage, we value honesty, consistency, and attention to
-              detail. Our mission is to make every home and workspace feel
-              refreshed, organized, and inviting.
-            </p>
+            <div className="space-y-4 text-gray-700 text-base sm:text-lg lg:text-xl leading-relaxed">
+              <p>
+                At Mexaclean, we take pride in delivering spotless results with
+                a personal touch. As an independent cleaning company rooted in
+                Mexican heritage, we value honesty, consistency, and attention
+                to detail. Our mission is to make every home and workspace feel
+                refreshed, organized, and inviting.
+              </p>
 
-            <p>
-              From deep cleans to recurring maintenance, our team approaches
-              every project with care — because a truly clean space goes beyond
-              the surface.
-            </p>
+              <p>
+                From deep cleans to recurring maintenance, our team approaches
+                every project with care — because a truly clean space goes
+                beyond the surface.
+              </p>
+            </div>
           </section>
         </ScrollAnimation>
 
@@ -58,21 +59,24 @@ const About: React.FC = () => {
           bidirectional={true}
           triggerOnce={false}
         >
-          <section id="about-owner" className="space-y-5">
-            <h2 className="text-xl xl:text-3xl text-center text-rose-800 font-semibold">
+          <section id="about-owner" className="space-y-6">
+            <h2 className="text-2xl lg:text-3xl xl:text-4xl text-center text-rose-800 font-semibold">
               Meet the Owner!
             </h2>
-            <div className="border-2 border-solid border-rose-300 m-1 md:m-5 rounded-xl">
-              <div className="flex flex-col md:flex-row md:items-center py-5 m-1 bg-rose-400 gap-6 rounded-xl">
-                <div className="md:w-1/2 flex justify-center">
+            <div className="border-2 border-rose-300 rounded-xl overflow-hidden">
+              <div className="flex flex-col lg:flex-row lg:items-center bg-rose-400 p-6 lg:p-8 gap-6 lg:gap-8">
+                <div className="lg:w-1/2 flex justify-center">
                   <img
                     src={OwnerImg}
                     alt="Pao, the founder of Mexaclean"
-                    className="w-full px-5 md:pl-4 max-w-xs rounded-full shadow-lg"
+                    className="w-full max-w-xs lg:max-w-sm rounded-2xl shadow-lg object-cover aspect-square"
+                    loading="lazy"
+                    width="320"
+                    height="320"
                   />
                 </div>
-                <div className="md:w-1/2 md:mr-20">
-                  <p className="text-white text-shadow-lg leading-relaxed px-6 md:px-0">
+                <div className="lg:w-1/2">
+                  <p className="text-white text-shadow-lg leading-relaxed text-base sm:text-lg lg:text-xl">
                     Hi, I'm Pao, the founder of Mexaclean. After moving from
                     Mexico, I wanted to bring the same pride, care, and warmth I
                     grew up with into my work here. Every clean isn't just about
@@ -91,73 +95,71 @@ const About: React.FC = () => {
           triggerOnce={false}
         >
           <section id="about-values">
-            <div
-              id="values-wrapper"
-              className="flex flex-col justify-between items-stretch w-full px-5 md:flex-row md:space-y-0 space-y-8 bg-rose-300/50 py-8"
-            >
-              <div className="flex flex-col gap-3 items-center text-center flex-1">
-                <div className="flex flex-row gap-2 items-center xl:mb-3">
-                  <img src={CareIcon} alt="Care icon" className="size-8" />
-                  <h3 className="text-lg xl:text-2xl font-semibold text-rose-800">
-                    Care
-                  </h3>
+            <div className="bg-rose-300/50 rounded-lg p-6 lg:p-10">
+              <div className="flex flex-col lg:flex-row lg:justify-between lg:items-stretch space-y-8 lg:space-y-0 lg:space-x-8">
+                <div className="flex flex-col gap-3 items-center text-center flex-1">
+                  <div className="flex flex-row gap-2 items-center mb-2">
+                    <img src={CareIcon} alt="Care icon" className="size-8" />
+                    <h3 className="text-xl lg:text-2xl xl:text-3xl font-semibold text-rose-800">
+                      Care
+                    </h3>
+                  </div>
+                  <p className="text-sm lg:text-base xl:text-lg text-gray-700">
+                    We treat every home like our own.
+                  </p>
                 </div>
-                <p className="text-sm xl:text-[18px] text-gray-700">
-                  We treat every home like our own.
-                </p>
-              </div>
 
-              {/* Divider */}
-              <div className="hidden md:block w-px h-24 bg-rose-400 mx-4"></div>
-              <div className="md:hidden w-full h-px bg-rose-400"></div>
+                {/* Divider */}
+                <div className="hidden lg:block w-px bg-rose-400"></div>
+                <div className="lg:hidden w-full h-px bg-rose-400"></div>
 
-              <div className="flex flex-col gap-3 items-center text-center flex-1">
-                <div className="flex flex-row gap-2 items-center xl:mb-3">
-                  <img
-                    src={QualityIcon}
-                    alt="Quality icon"
-                    className="size-8"
-                  />
-                  <h3 className="text-lg xl:text-2xl font-semibold text-rose-800">
-                    Quality
-                  </h3>
+                <div className="flex flex-col gap-3 items-center text-center flex-1">
+                  <div className="flex flex-row gap-2 items-center mb-2">
+                    <img
+                      src={QualityIcon}
+                      alt="Quality icon"
+                      className="size-8"
+                    />
+                    <h3 className="text-xl lg:text-2xl xl:text-3xl font-semibold text-rose-800">
+                      Quality
+                    </h3>
+                  </div>
+                  <p className="text-sm lg:text-base xl:text-lg text-gray-700">
+                    Every detail matters — your space deserves the best.
+                  </p>
                 </div>
-                <p className="text-sm xl:text-[18px] text-gray-700">
-                  Every detail matters — your space deserves the best.
-                </p>
-              </div>
 
-              {/* Divider */}
-              <div className="hidden md:block w-px h-24 bg-rose-400 mx-4"></div>
-              <div className="md:hidden w-full h-px bg-rose-400"></div>
+                {/* Divider */}
+                <div className="hidden lg:block w-px bg-rose-400"></div>
+                <div className="lg:hidden w-full h-px bg-rose-400"></div>
 
-              <div className="flex flex-col gap-3 items-center text-center flex-1">
-                <div className="flex flex-row gap-2 items-center xl:mb-3">
-                  <img
-                    src={RespectIcon}
-                    alt="Respect icon"
-                    className="size-8"
-                  />
-                  <h3 className="text-lg xl:text-2xl font-semibold text-rose-800">
-                    Respect
-                  </h3>
+                <div className="flex flex-col gap-3 items-center text-center flex-1">
+                  <div className="flex flex-row gap-2 items-center mb-2">
+                    <img
+                      src={RespectIcon}
+                      alt="Respect icon"
+                      className="size-8"
+                    />
+                    <h3 className="text-xl lg:text-2xl xl:text-3xl font-semibold text-rose-800">
+                      Respect
+                    </h3>
+                  </div>
+                  <p className="text-sm lg:text-base xl:text-lg text-gray-700">
+                    We respect your time, privacy, and comfort.
+                  </p>
                 </div>
-                <p className="text-sm xl:text-[18px] text-gray-700">
-                  We respect your time, privacy, and comfort.
-                </p>
               </div>
             </div>
           </section>
         </ScrollAnimation>
 
         <ScrollAnimation animation="slideUp" duration={800} delay={100}>
-          <section
-            id="about-mission"
-            className="flex flex-col justify-center px-3 md:px-5 lg:px-8 space-y-3"
-          >
-            <h2 className="text-xl xl:text-3xl text-rose-800">Our Mission</h2>
+          <section id="about-mission" className="space-y-4 lg:space-y-6">
+            <h2 className="text-2xl lg:text-3xl xl:text-4xl text-rose-800 font-semibold">
+              Our Mission
+            </h2>
 
-            <p>
+            <p className="text-gray-700 text-base sm:text-lg lg:text-xl leading-relaxed">
               At Mexaclean, our mission is simple — to make your space shine and
               your life easier. We're passionate about creating calm, refreshing
               environments where families and businesses thrive. With each
@@ -168,11 +170,11 @@ const About: React.FC = () => {
         </ScrollAnimation>
 
         <ScrollAnimation animation="scaleUp" duration={600} delay={200}>
-          <section
-            id="call-to-action"
-            className="flex justify-center w-full mx-auto"
-          >
-            <Button className="bg-rose-700 p-5 text-[18px] md:text-lg md:w-1/2 w-2/3 hover:bg-rose-800 focus:bg-rose-800">
+          <section id="call-to-action" className="text-center">
+            <Button
+              className="bg-rose-700 hover:bg-rose-800 focus:bg-rose-800 px-8 py-4 text-lg font-medium text-white"
+              asChild
+            >
               <Link to="/contact">Get in touch!</Link>
             </Button>
           </section>

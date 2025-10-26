@@ -1,0 +1,184 @@
+import BathroomHero from "@/assets/bathroom-img.avif";
+import Checkmark from "@/assets/checked.webp";
+import { Button } from "@/components/ui/button";
+import { Link } from "react-router-dom";
+import ScrollAnimation from "@/components/ScrollAnimation";
+import StaggeredList from "@/components/StaggeredList";
+
+function BathroomCleaning() {
+  return (
+    <>
+      <div className="-mt-10 lg:-mt-9">
+        <section id="br-hero">
+          <img
+            src={BathroomHero}
+            fetchPriority="high"
+            alt="Professional bathroom cleaning service hero image"
+            className="w-full h-60 md:h-80 lg:h-100 xl:h-150 2xl:h-200 object-cover object-center"
+          />
+          <ScrollAnimation
+            animation="fadeIn"
+            duration={800}
+            bidirectional={true}
+            triggerOnce={false}
+          >
+            <div className="bg-rose-400 text-lg md:text-xl lg:text-2xl text-center text-white font-semibold py-8 md:py-10">
+              <h1>Top Tier Bathroom Cleaning</h1>
+            </div>
+
+            <div className="max-w-4xl mx-auto px-4 sm:px-6 lg:px-8 py-6 lg:py-10">
+              <p className="text-gray-700 text-base sm:text-lg leading-relaxed">
+                Mexaclean brings the shine back to your most-used space. We deep
+                clean every surface with care, leaving your bathroom fresh,
+                disinfected, and beautifully renewed.
+              </p>
+            </div>
+          </ScrollAnimation>
+        </section>
+
+        <ScrollAnimation
+          animation="slideUp"
+          duration={800}
+          bidirectional={true}
+          triggerOnce={false}
+          threshold={0.2}
+        >
+          <section
+            id="br-included"
+            className="bg-rose-400 py-8 text-white mb-10"
+          >
+            <div className="max-w-4xl mx-auto px-4 sm:px-6 lg:px-8">
+              <h2 className="text-center text-xl mb-8">What's Included:</h2>
+
+              <div className="bg-rose-100 text-black rounded-lg p-6">
+                <StaggeredList
+                  delay={400}
+                  animation="slideUp"
+                  className="space-y-4"
+                >
+                  <li className="flex items-start">
+                    <span
+                      className="text-lime-600 mr-3 text-sm font-bold flex-shrink-0"
+                      aria-hidden="true"
+                    >
+                      ✓
+                    </span>
+                    <span className="text-gray-700">
+                      Deep cleaning of tubs, showers, sinks, and toilets
+                    </span>
+                  </li>
+
+                  <li className="flex items-start">
+                    <span
+                      className="text-lime-600 mr-3 text-sm font-bold flex-shrink-0"
+                      aria-hidden="true"
+                    >
+                      ✓
+                    </span>
+                    <span className="text-gray-700">
+                      Polishing mirrors, fixtures, and tiles
+                    </span>
+                  </li>
+
+                  <li className="flex items-start">
+                    <span
+                      className="text-lime-600 mr-3 text-sm font-bold flex-shrink-0"
+                      aria-hidden="true"
+                    >
+                      ✓
+                    </span>
+                    <span className="text-gray-700">
+                      Removing soap scum, mildew, and hard water stains
+                    </span>
+                  </li>
+
+                  <li className="flex items-start">
+                    <span
+                      className="text-lime-600 mr-3 text-sm font-bold flex-shrink-0"
+                      aria-hidden="true"
+                    >
+                      ✓
+                    </span>
+                    <span className="text-gray-700">
+                      Sanitizing high-touch areas
+                    </span>
+                  </li>
+
+                  <li className="flex items-start">
+                    <span
+                      className="text-lime-600 mr-3 text-sm font-bold flex-shrink-0"
+                      aria-hidden="true"
+                    >
+                      ✓
+                    </span>
+                    <span className="text-gray-700">
+                      Emptying trash and refreshing the space with a pleasant
+                      scent
+                    </span>
+                  </li>
+                </StaggeredList>
+              </div>
+            </div>
+          </section>
+        </ScrollAnimation>
+
+        <section className="max-w-4xl mx-auto px-4 sm:px-6 lg:px-8 mb-12">
+          <ScrollAnimation
+            animation="slideUp"
+            duration={800}
+            bidirectional={false}
+            delay={200}
+            threshold={0.3}
+          >
+            <div className="text-center mb-8">
+              <h2 className="text-2xl font-semibold text-gray-900">
+                Why Choose Mexaclean?
+              </h2>
+            </div>
+
+            <StaggeredList
+              delay={500}
+              animation="bounceUp"
+              className="space-y-6"
+            >
+              <div className="bg-rose-400 rounded-lg p-6 flex items-start gap-4 text-white">
+                <img src={Checkmark} alt="" className="w-8 h-8 flex-shrink-0" />
+                <p className="text-sm sm:text-base">
+                  <em className="font-semibold">Personal Touch: </em>
+                  Independently owned, we treat every home with care.
+                </p>
+              </div>
+
+              <div className="bg-rose-400 rounded-lg p-6 flex items-start gap-4 text-white">
+                <img src={Checkmark} alt="" className="w-8 h-8 flex-shrink-0" />
+                <p className="text-sm sm:text-base">
+                  <em className="font-semibold">Safe & Effective: </em>
+                  Eco-friendly products safe for families and pets.
+                </p>
+              </div>
+
+              <div className="bg-rose-400 rounded-lg p-6 flex items-start gap-4 text-white">
+                <img src={Checkmark} alt="" className="w-8 h-8 flex-shrink-0" />
+                <p className="text-sm sm:text-base">
+                  <em className="font-semibold">Reliable Results: </em>
+                  Consistency and attention to detail, every time.
+                </p>
+              </div>
+
+              <div className="text-center mt-8">
+                <Button
+                  className="bg-rose-600 hover:bg-rose-700 px-8 py-3 text-white font-medium"
+                  asChild
+                >
+                  <Link to="/contact">Contact Us Today</Link>
+                </Button>
+              </div>
+            </StaggeredList>
+          </ScrollAnimation>
+        </section>
+      </div>
+    </>
+  );
+}
+
+export default BathroomCleaning;

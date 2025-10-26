@@ -3,23 +3,32 @@ import Navigation from "./components/Navigation";
 import Home from "./pages/Home";
 import About from "./pages/About";
 import Contact from "./pages/Contact";
+import Bathrooms from "./pages/BathroomCleaning";
+import Kitchen from "./pages/KitchenCleaning";
+import AllRooms from "./pages/AllRoomCleaning";
+import Bedrooms from "./pages/BedroomCleaning";
 import "./App.css";
-import Nav from "@/components/Navigation";
 import Footer from "@/components/Footer";
 
 function App() {
   return (
-    <Router>
-      <div className="min-h-screen bg-gray-50 overflow-x-hidden">
+    <div className="overflow-x-hidden">
+      <Router>
         <Navigation />
-        <Routes>
-          <Route path="/" element={<Home />} />
-
-          <Route path="/about" element={<About />} />
-          <Route path="/contact" element={<Contact />} />
-        </Routes>
-      </div>
-    </Router>
+        <main className="min-h-screen bg-gray-50 pt-25 lg:pt-30">
+          <Routes>
+            <Route path="/" element={<Home />} />
+            <Route path="/about" element={<About />} />
+            <Route path="/contact" element={<Contact />} />
+            <Route path="/bathroom-cleaning" element={<Bathrooms />} />
+            <Route path="/kitchen-cleaning" element={<Kitchen />} />
+            <Route path="/all-room-cleaning" element={<AllRooms />} />
+            <Route path="/bedroom-cleaning" element={<Bedrooms />} />
+          </Routes>
+        </main>
+        <Footer />
+      </Router>
+    </div>
   );
 }
 

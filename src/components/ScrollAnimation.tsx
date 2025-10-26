@@ -9,7 +9,8 @@ type AnimationType =
   | "slideRight"
   | "scaleIn"
   | "scaleUp"
-  | "rotateIn";
+  | "rotateIn"
+  | "bounceUp";
 
 interface ScrollAnimationProps {
   children: React.ReactNode;
@@ -71,6 +72,12 @@ const animations = {
     exit: "opacity-0 rotate-3 scale-95",
     transition: "transition-all ease-out",
   },
+  bounceUp: {
+    initial: "opacity-0 translate-y-12",
+    animate: "opacity-100 translate-y-0",
+    exit: "opacity-0 translate-y-12",
+    transition: "transition-all ease-[cubic-bezier(0.68,-0.55,0.265,1.55)]",
+  },
 };
 
 export const ScrollAnimation: React.FC<ScrollAnimationProps> = ({
@@ -115,6 +122,11 @@ export const ScrollAnimation: React.FC<ScrollAnimationProps> = ({
         ${animationConfig.transition} 
         ${getAnimationState()}
         ${className}
+        ${
+          isVisible && className.includes("animate-when-visible")
+            ? "animate-when-visible"
+            : ""
+        }
       `.trim()}
     >
       {children}
