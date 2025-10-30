@@ -96,8 +96,8 @@ const Contact: React.FC = () => {
 
       // EmailJS configuration - you'll need to replace these with your actual values
       const templateParams = {
-        from_name: formData.name,
-        from_email: formData.email,
+        name: formData.name,
+        email: formData.email,
         phone: formData.phone,
         service_area: formData.serviceArea,
         message: formData.message,
@@ -107,10 +107,10 @@ const Contact: React.FC = () => {
 
       // Replace 'YOUR_SERVICE_ID', 'YOUR_TEMPLATE_ID', 'YOUR_PUBLIC_KEY' with your EmailJS credentials
       await emailjs.send(
-        "YOUR_SERVICE_ID",
-        "YOUR_TEMPLATE_ID",
+        "service_m9kq3ri",
+        "template_nb1bidk",
         templateParams,
-        "YOUR_PUBLIC_KEY"
+        "Ieh2xE41FfuGElsMo"
       );
 
       setSubmitStatus("success");
@@ -351,8 +351,8 @@ const Contact: React.FC = () => {
                         Failed to send message
                       </h3>
                       <p className="text-sm mt-1">
-                        Please try again or contact us directly at your phone
-                        number.
+                        Please try again or contact us directly by phone, email
+                        or WhatsApp.
                       </p>
                     </div>
                   </div>

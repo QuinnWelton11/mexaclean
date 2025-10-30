@@ -29,7 +29,7 @@ function App() {
             element={
               <>
                 <Navigation />
-                <main className="min-h-screen bg-gray-50 pt-25 lg:pt-30">
+                <main className="min-h-screen pt-25 lg:pt-30">
                   <Routes>
                     <Route path="/" element={<Home />} />
                     <Route path="/about" element={<About />} />

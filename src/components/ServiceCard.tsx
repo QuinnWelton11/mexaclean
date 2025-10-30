@@ -4,10 +4,10 @@ import { Link } from "react-router-dom";
 
 // Map service titles to their respective routes
 const serviceRoutes: { [key: string]: string } = {
-  Bathrooms: "/bathroom-cleaning",
-  Kitchen: "/kitchen-cleaning",
-  "All Rooms": "/all-room-cleaning",
-  Bedrooms: "/bedroom-cleaning",
+  "Bathroom Cleaning": "/bathroom-cleaning",
+  "Kitchen Cleaning": "/kitchen-cleaning",
+  "All Rooms Cleaning": "/all-room-cleaning",
+  "Bedroom Cleaning": "/bedroom-cleaning",
 };
 
 function ServiceCard() {
@@ -50,7 +50,7 @@ function ServiceCard() {
             </ul>
 
             <Button
-              className="mt-5 w-full bg-rose-700 hover:bg-rose-800 text-white shadow-md hover:shadow-lg transition-all duration-200 focus:ring-2 focus:ring-rose-500 focus:ring-offset-2"
+              className="mt-5 w-full bg-rose-500/90 hover:bg-rose-700/90 text-white text-shadow-md hover:shadow-lg transition-all duration-200 focus:ring-2 focus:ring-rose-500 focus:ring-offset-2"
               asChild
             >
               <Link to={serviceRoutes[service.title] || "/contact"}>

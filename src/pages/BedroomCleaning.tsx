@@ -37,7 +37,7 @@ function BedroomCleaning() {
             src={BedroomHero}
             fetchPriority="high"
             alt="Professional bedroom cleaning service hero image"
-            className="w-full h-60 md:h-80 lg:h-100 xl:h-150 2xl:h-200 object-cover object-center"
+            className="w-full h-60 md:h-80 lg:h-96 xl:h-[500px] object-cover object-center"
           />
           <ScrollAnimation
             animation="fadeIn"

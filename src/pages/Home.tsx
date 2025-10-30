@@ -51,7 +51,7 @@ const Home: React.FC = () => {
                 <img
                   src={TitleImg}
                   alt="Mexaclean Professional Cleaning Services"
-                  className="w-2xs mx-auto md:w-sm lg:w-md border-b-1 border-rose-300 mb-8"
+                  className="w-2xs mx-auto md:w-sm lg:w-md border-b-1 border-rose-300 mb-8 "
                   loading="eager"
                   fetchPriority="high"
                 />

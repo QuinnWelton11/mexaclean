@@ -14,7 +14,7 @@ interface ServiceData {
 export const serviceData: ServiceData[] = [
   {
     id: 1,
-    title: "Bathrooms",
+    title: "Bathroom Cleaning",
     image: Bathroom,
     alt: "Bathroom cleaning service",
     services: [
@@ -27,7 +27,7 @@ export const serviceData: ServiceData[] = [
   },
   {
     id: 2,
-    title: "Kitchen",
+    title: "Kitchen Cleaning",
     image: Kitchen,
     alt: "Kitchen cleaning service",
     services: [
@@ -41,7 +41,7 @@ export const serviceData: ServiceData[] = [
   },
   {
     id: 3,
-    title: "All Rooms",
+    title: "All Rooms Cleaning",
     image: AllRooms,
     alt: "All rooms cleaning service",
     services: [
@@ -55,7 +55,7 @@ export const serviceData: ServiceData[] = [
   },
   {
     id: 4,
-    title: "Bedrooms",
+    title: "Bedroom Cleaning",
     image: Bedrooms,
     alt: "Bedroom cleaning service",
     services: [
